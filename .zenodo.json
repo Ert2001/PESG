@@ -2,10 +2,11 @@
   "title": "PESG: Experimental spherical star cartographic projections",
   "creators": [
     {
-      "name": "León, Ernesto"
+      "name": "León, Ernesto",
+      "orcid": "0000-0001-7955-7909"
     }
   ],
-  "description": "Experimental code for PESG V3 and V4 spherical cartographic projections. Preliminary research.",
+  "description": "Experimental code, frozen comparison tables for PESG V2–V4, and English and Portuguese manuscripts on the asymmetric six-lobed equal-area South Polar star map projections PESG V3-6 and V4-6. Preliminary research, not peer reviewed. Code is MIT; original manuscript text and figures are CC BY 4.0; third-party data retain original terms.",
   "upload_type": "software",
   "license": "mit",
   "keywords": [
