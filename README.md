@@ -1,12 +1,12 @@
 # PESG — Generalized South Polar Star Projection
 
-Research code and frozen comparison data for the PESG family, with emphasis on the asymmetric six-lobed PESG V3-6 and PESG V4-6 projections.
+Research code and frozen comparison data for the PESG family, with PESG V4-6 (curved seams) as the primary model and PESG V3-6 (straight seams) as its comparative reference.
 
 ## Current revision — 28 December 2026
 
-**Read the [technical corrigendum (PT/EN)](revision_2026_12_28/CORRECOES_MANUSCRITOS.md) alongside both original preprints.** Newly executed tests cover inverse round trips (1.2 million total), standardized 1M sphere/WGS84 comparisons, and historical benchmarks Berghaus, Gringorten, Winkel Tripel and Robinson. The [supplement](revision_2026_12_28/README.md) provides reproducibility instructions, exact metrics, AI disclosure and limitations. Original PDFs and frozen inputs remain unchanged; author review is pending before the archival deposit.
+**Author-requested primary model: PESG V4-6; V3-6 remains the comparator.** Read the revised [English preprint](final_review/paper/PESG_V4-6_Preprint_EN.pdf) and [Portuguese preprint](final_review/paper/PESG_V4-6_Preprint_PT.pdf). The final review adds versioned Natural Earth 5.1.2 land-cut convergence, Antarctic land mask validation, formal interior equal-area and injectivity proofs with boundary qualifications, and complete transparency about tools, algorithms, code, CSVs and generative AI. See [reproducibility inventory](final_review/REPRODUCIBILITY.md), [mathematical review](final_review/MATHEMATICAL_REVIEW.md), and [land results](final_review/results/land_cuts.csv). The frozen original files remain unchanged. Revised manuscripts supersede original claims where they differ. The prior [technical supplement](revision_2026_12_28/README.md) records 1.2 million inverse tests and common-mask sphere/WGS84 comparisons. Technical preprint, not peer reviewed.
 
-## Manuscripts (preprints)
+## Original manuscripts (historical versions)
 
 - [English manuscript](PESG_Manuscript_EN.pdf)
 - [Portuguese manuscript](PESG_Artigo_Cientifico.pdf)

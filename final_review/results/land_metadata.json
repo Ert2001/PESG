@@ -1,0 +1,13 @@
+{
+  "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_50m_land.geojson",
+  "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+  "release": "v5.1.2",
+  "geos": "3.13.1-CAPI-1.19.2",
+  "radius_km": 6371,
+  "method": "GEOS strict polygon interior at segment midpoint, spherical great-circle length between seam samples; northern hemisphere only; lake subtraction not applied; coastal sampling convergence not a formal error bound",
+  "antartic_sobol_generated": 1048576,
+  "antartic_land_valid": 376084,
+  "antartic_shape_rms": 0.019663197201258024,
+  "antartic_angular_median_deg": 0.8329024286421289,
+  "antartic_angular_p95_deg": 2.1099249934896074
+}
