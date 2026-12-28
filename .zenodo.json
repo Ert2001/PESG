@@ -1,0 +1,17 @@
+{
+  "title": "PESG: Experimental spherical star cartographic projections",
+  "creators": [
+    {
+      "name": "León, Ernesto"
+    }
+  ],
+  "description": "Experimental code for PESG V3 and V4 spherical cartographic projections. Preliminary research.",
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "cartography",
+    "map projections",
+    "equal-area",
+    "Antarctica"
+  ]
+}
