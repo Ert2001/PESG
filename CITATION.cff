@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "PESG: Experimental spherical star cartographic projections"
+authors:
+  - family-names: León
+    given-names: Ernesto
+repository-code: "https://github.com/Ert2001/PESG"
+license: MIT
+type: software
