@@ -33,6 +33,9 @@ python PESG4_Experimento.py
 
 The scripts download Natural Earth 1:50m GeoJSON if absent. Package versions and upstream data revision are not pinned. Full optimization may take substantial time. V4 requires the V3 comparison CSV. The --render-only option requires cached intermediate CSVs. Reproduction has not been independently validated. The V2 experiment source is not currently included; its frozen comparison table is preserved.
 
+
+**Reproducibility scope:** the frozen V3/V4 comparison tables contain six-lobed experiment rows with 131,072 sampled points. The manuscripts report a separate 1,048,576-point validation and slightly different numerical estimates. These tables are the original frozen comparison outputs, not the complete raw evidence of that later validation. The latter's exact configuration, scripts and results should be archived separately when available.
+
 ## Licensing and citation
 
 Original Python code: MIT. Original text and figures: CC BY 4.0. Third-party data retain their original terms. See CITATION.cff for citation metadata. No DOI is claimed until a deposit is published and verified.
