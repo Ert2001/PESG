@@ -6,7 +6,7 @@
       "orcid": "0000-0001-7955-7909"
     }
   ],
-  "description": "Experimental code, frozen comparison tables for PESG V2–V4, and English and Portuguese manuscripts on the asymmetric six-lobed equal-area South Polar star map projections PESG V3-6 and V4-6. Preliminary research, not peer reviewed. Code is MIT; original manuscript text and figures are CC BY 4.0; third-party data retain original terms.",
+  "description": "Experimental code, frozen comparison tables for PESG V2–V4, and English and Portuguese manuscripts on the asymmetric six-lobed equal-area South Polar star map projections PESG V3-6 and V4-6. Includes the reproducible 1,048,576-Sobol-point validation script and frozen CSV, with a separate verification note on scope and limitations. Preliminary research, not peer reviewed. Code is MIT; original manuscript text and figures are CC BY 4.0; third-party data retain original terms.",
   "upload_type": "software",
   "license": "mit",
   "keywords": [
