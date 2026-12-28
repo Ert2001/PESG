@@ -2,6 +2,10 @@
 
 Research code and frozen comparison data for the PESG family, with emphasis on the asymmetric six-lobed PESG V3-6 and PESG V4-6 projections.
 
+## Current revision — 28 December 2026
+
+**Read the [technical corrigendum (PT/EN)](revision_2026_12_28/CORRECOES_MANUSCRITOS.md) alongside both original preprints.** Newly executed tests cover inverse round trips (1.2 million total), standardized 1M sphere/WGS84 comparisons, and historical benchmarks Berghaus, Gringorten, Winkel Tripel and Robinson. The [supplement](revision_2026_12_28/README.md) provides reproducibility instructions, exact metrics, AI disclosure and limitations. Original PDFs and frozen inputs remain unchanged; author review is pending before the archival deposit.
+
 ## Manuscripts (preprints)
 
 - [English manuscript](PESG_Manuscript_EN.pdf)

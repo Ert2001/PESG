@@ -25,3 +25,7 @@ The manuscript primary PESG values agree to their stated precision. The 1M sampl
 - WGS84 tests use 131072 samples and geodetic latitude generated from uniform sphere-sampling before authalic conversion; this is not a 1M ellipsoidal uniform-area test.
 - From frozen cut lengths, cut reduction is 22.7554% (22.76% rounded); the 1M shape RMS increase is 2.3674% (2.37% rounded). These agree substantively with the manuscript's approximate 22.75% and 2.36%.
 - Original manuscripts preserved unchanged. This audit is a computational reproduction of the supplied script, not a peer review or independent verification of novelty, proof, all benchmarks, land cuts, inverse test or GIS interoperability.
+
+## Follow-up validation (28 December 2026)
+
+The gaps above describe the original script, not the later supplement. See [corrigendum](revision_2026_12_28/CORRECOES_MANUSCRITOS.md) and [reproducibility protocol](revision_2026_12_28/README.md). The inverse, uniform-area WGS84 1M test, common-mask historical comparisons and separate south-of-60° geographic-band analyses were executed. Land-cut lengths and Antarctic-land metrics have not been independently recomputed; formal mathematical proof and independent scientific review remain pending. The original audit is retained as a historical record.

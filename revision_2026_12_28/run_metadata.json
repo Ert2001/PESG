@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "PROJ": "9.6.0",
+  "seed_sobol": 831,
+  "sobol_power": 20,
+  "seed_roundtrip": 20261228,
+  "roundtrip_n": 100000,
+  "eps_deg": 1e-05,
+  "stability_threshold": 0.001,
+  "authalic_radius_m": 6371007.180918476
+}
